@@ -181,9 +181,3 @@ To add a new model, add an entry to the `MODELS` dict in `backend/main.py`.
 - [ ] User login and cloud gallery
 - [ ] Rate limiting
 - [ ] Docker setup and live deployment
-
----
-
-## 📄 License
-
-This project is licensed under the MIT License. Add a `LICENSE` file to your repository if you want to use it.
